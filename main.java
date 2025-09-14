@@ -18,15 +18,15 @@ public class main {
             System.out.print("Lựa chọn của bạn:");
             int choice = Integer.parseInt(scanner.nextLine());
             switch(choice){
-                case 1:
+                case 1:displayListStudent();
                     break;
-                case 2:
+                case 2:inputListStudents(scanner);
                     break;
-                case 3:
+                case 3:updatelistStudents(scanner);
                     break;
-                case 4:
+                case 4:deleteListStudents(scanner);
                     break;
-                case 5:
+                case 5:SearchByName(scanner);
                     break;
                 case 6: System.exit(0);
                     break;
@@ -120,6 +120,7 @@ public class main {
 
 
 }
+
 
 
 
